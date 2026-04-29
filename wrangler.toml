@@ -1,0 +1,14 @@
+name = "chile-hot-news"
+main = "src/index.ts"
+compatibility_date = "2026-04-29"
+
+# 15:00 UTC ~= 智利夏令时 12:00（冬令时会有1小时偏差）
+[triggers]
+crons = ["0 15 * * *"]
+
+[[kv_namespaces]]
+binding = "NEWS_KV"
+id = "REPLACE_WITH_YOUR_KV_ID"
+
+[vars]
+TOP_N = 10
